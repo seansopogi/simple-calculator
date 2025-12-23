@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Main Container -->
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>🧮 Simple Calculator</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Calculator Card -->
+      <div class="calculator-card">
+        <!-- Display Screen -->
+        <div class="display-screen">
+          <div class="previous-operand" id="previousOperand"></div>
+          <div class="operation" id="operation"></div>
+          <div class="current-operand" id="currentOperand">0</div>
+        </div>
+
+        <!-- Buttons Grid -->
+        <div class="buttons-grid">
+          <!-- Row 1: Clear and Delete -->
+          <button class="btn btn-function" id="clearBtn" data-action="clear">AC</button>
+          <button class="btn btn-function" id="deleteBtn" data-action="delete">DEL</button>
+          <button class="btn btn-function" id="percentBtn" data-action="percent">%</button>
+          <button class="btn btn-operator" id="divideBtn" data-operation="÷">÷</button>
+
+          <!-- Row 2: Number buttons 7-8-9 and multiply -->
+          <button class="btn btn-number" data-number="7">7</button>
+          <button class="btn btn-number" data-number="8">8</button>
+          <button class="btn btn-number" data-number="9">9</button>
+          <button class="btn btn-operator" id="multiplyBtn" data-operation="×">×</button>
+
+          <!-- Row 3: Number buttons 4-5-6 and minus -->
+          <button class="btn btn-number" data-number="4">4</button>
+          <button class="btn btn-number" data-number="5">5</button>
+          <button class="btn btn-number" data-number="6">6</button>
+          <button class="btn btn-operator" id="subtractBtn" data-operation="-">−</button>
+
+          <!-- Row 4: Number buttons 1-2-3 and plus -->
+          <button class="btn btn-number" data-number="1">1</button>
+          <button class="btn btn-number" data-number="2">2</button>
+          <button class="btn btn-number" data-number="3">3</button>
+          <button class="btn btn-operator" id="addBtn" data-operation="+">+</button>
+
+          <!-- Row 5: Zero and decimal -->
+          <button class="btn btn-number btn-zero" data-number="0">0</button>
+          <button class="btn btn-number" data-number=".">.</button>
+          <button class="btn btn-equals" id="equalsBtn">=</button>
+        </div>
+
+        <!-- History Section -->
+        <div class="history-section">
+          <h3>Calculation History</h3>
+          <div class="history-list" id="historyList">
+            <p class="empty-history">No calculations yet</p>
+          </div>
+          <button class="clear-history-btn" id="clearHistoryBtn">Clear History</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
